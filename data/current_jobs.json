@@ -48,18 +48,6 @@
     "url": "https://jpmc.fa.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX_1001#210795711"
   },
   {
-    "id": "oracle:210681120",
-    "company": "JPMorgan Chase",
-    "category": "FINANCE",
-    "title": "Global Investment Banking - Financial Sponsors Group, Analyst",
-    "location": "Central and Western, Hong Kong Island, Hong Kong",
-    "location_group": "Hong Kong",
-    "posted_at": "2025-11-24 00:00:00",
-    "department": "",
-    "team": "Analysts",
-    "url": "https://jpmc.fa.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX_1001#210681120"
-  },
-  {
     "id": "oracle:210716079",
     "company": "JPMorgan Chase",
     "category": "FINANCE",
@@ -142,18 +130,6 @@
     "department": "Research",
     "team": "",
     "url": "https://morganstanley.eightfold.ai/careers/job/549800423238"
-  },
-  {
-    "id": "eightfold:JR044975",
-    "company": "Morgan Stanley",
-    "category": "FINANCE",
-    "title": "Fixed Income Division - Analyst, Taiwan Institutional Sales (Hong Kong)",
-    "location": "HK",
-    "location_group": "Hong Kong",
-    "posted_at": "2026-09-30 00:00:00",
-    "department": "Trading- IM",
-    "team": "",
-    "url": "https://morganstanley.eightfold.ai/careers/job/549800531335"
   },
   {
     "id": "oracle:151755",
